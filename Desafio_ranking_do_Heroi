@@ -1,0 +1,38 @@
+let vitorias = 0
+let derrotas = 0
+let ranking = rankingDoHeroi()
+let saldo = saldoDeVitorias()
+
+function saldoDeVitorias(){
+    let x = vitorias - derrotas
+    return x
+}
+
+ function rankingDoHeroi(){
+    let base = saldoDeVitorias()
+    let y = " "
+    if(base < 10){
+      y = "ferro"
+    }
+    else if(base >= 10 && base <= 20){
+      y = "bronze"
+    }
+    else if(base >= 21 && base <= 50){
+      y = "prata"
+    }
+    else if(base >= 51 && base <= 80){
+      y = "ouro"
+    }
+    else if(base >= 81 && base <= 90){
+      y = "Diamante"
+    }
+    else if(base >= 91 && base <= 100){
+      y = "Lendário"
+    }
+    else{
+      y = "Imortal"
+    }
+return y
+}
+
+console.log("O Herói tem de saldo de vitórias igual a " + saldo + ", e  está no nível " + ranking)
